@@ -2,7 +2,7 @@
 
 Standalone desktop **Wellhead Control Panel (WHCP)** hydraulic schematic CAD editor, real-time implicit nodal physics simulator, PLC ladder logic engine, BOM/Excel catalog manager, and multi-sheet engineering print composer for Windows.
 
-[**Download (Releases)**](https://github.com/whcpsim/whcpsim-studio/releases) · [**Website**](https://whcpsim.com) · [**Online Documentation**](https://whcpsim.com/docs/) · [**Report a Bug**](https://github.com/whcpsim/whcpsim-studio/issues)
+[**Download (Releases)**](https://github.com/whcpsim/whcpsim-studio/releases) · [**Website**](https://whcpsim.com) · [**Online Documentation**](https://whcpsim.com/docs/) · [**User Guide (PDF)**](https://github.com/whcpsim/whcpsim-studio/releases/latest/download/WHCPSim-Studio-User-Guide.pdf) · [**Report a Bug**](https://github.com/whcpsim/whcpsim-studio/issues)
 
 ![WHCPSim Studio CAD Editor](https://whcpsim.com/screenshots/cad_editor.jpg)
 
@@ -11,8 +11,8 @@ Standalone desktop **Wellhead Control Panel (WHCP)** hydraulic schematic CAD edi
 ## Key Features
 
 - **ISO 1219-1 Hydraulic CAD**: 36 hydraulic, instrumentation, actuator, and electrical control components with magnetic snapping, wire-drop Tee/Cross-Tee insertion, upright horizontal mirroring (`X`), orthogonal routing with bridge jumpers, and dockable/floatable toolbars & sidebars.
-- **Inline Tubing Size Callouts (`[SZ]` / `U`) & Spec Pill**: Compact P&ID tubing specs (`1/4"x.035"`, `1/4"x.070"C&T`) rendered once per continuous header and at size transitions, plus a live hover/selection spec, MAWP, and pressure pill.
-- **Live Design Rule Check (DRC)**: 20 configurable background DRC rules covering pressure-zone PRV coverage, under-rated and oversized tubing MAWP, component MAWP, instrument ranges, suction sizing, open drain/vent ports, and PLC syntax — with 1-click Auto-Fixes and single-step Undo.
+- **Inline Tubing Size Callouts (`U`) & Spec Pill**: Compact P&ID tubing specs (`1/4"x.035"`, `1/4"x.070"C&T`) rendered once per continuous header and at size transitions, plus a live hover/selection spec, MAWP, and pressure pill.
+- **Live Design Rule Check (DRC)**: 21 configurable background DRC rules covering pressure-zone PRV coverage, under-rated and oversized tubing MAWP, component MAWP, instrument ranges, suction sizing, open drain/vent ports, and PLC syntax — with 1-click Auto-Fixes and single-step Undo.
 - **Real-Time Nodal Physics & Charging Time Analysis (`Ctrl+Shift+C`)**: Sparse implicit hydraulic solver with integral pump discharge check valves, accumulator polytropic gas compression (`n = 1.12`), 1:1 intensifier free-flow bypass, and `0.5x`–`8x` simulation speed.
 - **PLC Ladder Logic & Floating Console**: Standalone PLC Ladder editor with live rung highlighting, SVG/PNG export, and an interactive floating PLC & Electrical Console (`ESD`, `PSD`, `F&G`, pushbuttons, timers, solenoids).
 - **BOM, Excel Catalog & Multi-Sheet Exports**: Natural 2-letter BOM IDs, `Catalog_Data.xlsx` sync, Sheet Composer with custom 2D titleblock grid & vector SVG logos, and multi-page **PDF**, **SVG**, **PNG**, and **AutoCAD DXF** export.
@@ -23,7 +23,7 @@ Standalone desktop **Wellhead Control Panel (WHCP)** hydraulic schematic CAD edi
 2. Extract the archive to any folder — no installer and no external VC++ runtime DLLs required.
 3. Run **`whcpsim_studio.exe`**.
 4. Open a sample schematic from `schematics/` (or start from scratch using the [**Online Tutorial**](https://whcpsim.com/docs/tutorial.html)).
-5. Press **`Space`** to start/pause live simulation and **`F1`** for offline contextual Help.
+5. Press **`Space`** to start/pause live simulation, press **`F1`** for offline contextual Help, or read the bundled `WHCPSim-Studio-User-Guide.pdf` (also downloadable separately via [**User Guide (PDF)**](https://github.com/whcpsim/whcpsim-studio/releases/latest/download/WHCPSim-Studio-User-Guide.pdf)).
 
 ## Keyboard Shortcuts
 
