@@ -1,0 +1,56 @@
+name: Bug Report
+description: Report a bug in WHCPSim Studio (Windows Desktop or Web Simulator)
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Where did this issue occur?
+      options:
+        - "Windows Desktop — Portable ZIP"
+        - "Windows Desktop — Microsoft Store"
+        - "Web Simulator (whcpsim.com/play/)"
+        - "Website / Docs"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version / Browser
+      description: App version (Help -> About) or browser name/version for Web Simulator.
+      placeholder: "e.g., v1.0.0 on Windows 11 — or Chrome 131 on Windows 11"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Observed Behavior
+      description: What went wrong?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen instead?
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Schematic / Screenshots / Crash Log
+      description: "Optional: attach a minimal .json schematic, screenshot, or crash log (%LOCALAPPDATA%\\WHCPSim Studio\\crash.log)."
