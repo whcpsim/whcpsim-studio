@@ -2,7 +2,7 @@
 
 Standalone desktop **Wellhead Control Panel (WHCP)** hydraulic schematic CAD editor, real-time implicit nodal physics simulator, PLC ladder logic engine, BOM/Excel catalog manager, and multi-sheet engineering print composer for Windows — plus a zero-install WebAssembly Live Simulator in your browser.
 
-[**Download (Releases)**](https://github.com/whcpsim/whcpsim-studio/releases) · [**Live Web Demo**](https://whcpsim.com/play/) · [**Website**](https://whcpsim.com) · [**Online Documentation**](https://whcpsim.com/docs/) · [**User Guide (PDF)**](https://github.com/whcpsim/whcpsim-studio/releases/download/v1.1.1/WHCPSim-Studio-v1.1.1-User-Guide.pdf) · [**Report a Bug**](https://github.com/whcpsim/whcpsim-studio/issues)
+[**Microsoft Store**](https://apps.microsoft.com/detail/9P1PPD8BBRTD) · [**Portable .zip (Releases)**](https://github.com/whcpsim/whcpsim-studio/releases) · [**Live Web Demo**](https://whcpsim.com/play/) · [**Website**](https://whcpsim.com) · [**Online Documentation**](https://whcpsim.com/docs/) · [**User Guide (PDF)**](https://github.com/whcpsim/whcpsim-studio/releases/download/v1.1.1/WHCPSim-Studio-v1.1.1-User-Guide.pdf) · [**Report a Bug**](https://github.com/whcpsim/whcpsim-studio/issues)
 
 ![WHCPSim Studio CAD Editor](https://whcpsim.com/screenshots/cad_editor.png)
 
@@ -19,7 +19,7 @@ Standalone desktop **Wellhead Control Panel (WHCP)** hydraulic schematic CAD edi
 
 ## Quick Start (Windows x64)
 
-1. Download `WHCPSim-Studio-v1.1.1-win64.zip` from the [**Releases**](https://github.com/whcpsim/whcpsim-studio/releases) page (optional: verify against the accompanying `.sha256` file).
+1. Install directly from the [**Microsoft Store**](https://apps.microsoft.com/detail/9P1PPD8BBRTD) (Microsoft-signed with automatic updates), or download the portable `WHCPSim-Studio-v1.1.1-win64.zip` from the [**Releases**](https://github.com/whcpsim/whcpsim-studio/releases) page (verify against `.sha256`).
 2. Extract the archive to any folder — no installer and no external VC++ runtime DLLs required.
 3. Run **`whcpsim_studio.exe`**.
 4. Open any of the 10 bundled `.whcpsim` WHCP & HPU sample schematics via **Help → Open Schematic Samples** (or start from scratch using the [**Online Tutorial**](https://whcpsim.com/docs/tutorial.html)).
